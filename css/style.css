@@ -1,0 +1,18 @@
+:root {
+    --bg: #FFF7F8;
+    --paper: #FFFFFF;
+    --ink: #2B1F22;
+    --muted: #9C8A8E;
+    --line: #F0D9DE;
+
+    --primary: #C75D74;        
+    --primary-deep: #A0435A;   
+
+    --purple-soft: #F4D5DD;    
+    --purple-dark: #7A3647;
+
+    --owe-you: #D66A80;
+    --you-owe: #E49AAB;
+
+    --chip: #FBECEF;
+}

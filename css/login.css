@@ -1,0 +1,137 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: 'Vazirmatn', sans-serif;
+    background: var(--bg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.log-in {
+    display: flex;
+    width: 100%;
+    max-width: 1180px;
+    margin: 0 auto;
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    overflow: hidden;
+    background: var(--paper);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .03);
+}
+
+.left {
+    flex: 1.1;
+    background-color: var(--paper);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 56px;
+    position: relative;
+    overflow: hidden;
+}
+
+.right {
+    flex: 1.1;
+    background-color: var(--primary);
+    color: #EFEAE0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 56px;
+    position: relative;
+    overflow: hidden;
+}
+
+.right h1 {
+    font-size: 36px;
+    line-height: 1.6;
+    margin: 0 0 12px;
+}
+
+.right p {
+    font-size: 14px;
+    line-height: 1.8;
+    color: var(--purple-soft);
+    margin: 0;
+}
+
+.left h3 {
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.field {
+    margin-bottom: 16px;
+}
+
+.field label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12.5px;
+    color: var(--muted);
+}
+
+.field input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 12px 14px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14px;
+    background: #FCFBF8;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 8px;
+    background: var(--primary);
+    color: #ffffff;
+    border: none;
+    padding: 12px 14px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 14.5px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.switch-line {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.new {
+    color: var(--primary-deep);
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.sub {
+    color: var(--muted);
+    font-size: 13.5px;
+    margin-bottom: 28px;
+}
+
+@media (max-width: 768px) {
+    body {
+        align-items: flex-start;
+    }
+    .log-in {
+        flex-direction: column;
+        border-radius: 0;
+        min-height: 100vh;
+    }
+    .right, .left {
+        padding: 32px;
+    }
+}
